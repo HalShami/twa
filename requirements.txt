@@ -1,0 +1,6 @@
+flask
+supabase
+beautifulsoup4
+requests
+python-dotenv
+playwright
